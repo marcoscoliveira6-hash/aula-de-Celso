@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.menu-navegacao {
+    background-color: #333; 
+    padding: 15px 0;
+}
+.menu-navegacao ul {
+    display: flex;
+    justify-content: center; 
+    list-style: none;        
+}
+
+.menu-navegacao li {
+    margin: 0 20px;
+}
+.menu-navegacao a {
+    color: white;
+    text-decoration: none;   
+    font-weight: bold;
+    transition: 0.3s;        
+}
+.menu-navegacao a:hover {
+    color: #ff9900;          
+}
