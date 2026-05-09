@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav id="navbar">
+            <div class="logo">MeuPortfólio</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Olá, eu sou um estudante do ensino médio técnico de informatica do SESI/SENAI CIMATEC.</h1>
+            <p>Gostaria de saber mais sobre o meu atual projeto?</p>
+            <button id="btn-saiba-mais">Saiba mais aqui!</button>
+        </div>
+    </section>
+
+    <section id="projetos" class="container">
+        <h2>Meus Projetos</h2>
+        <div class="grid-projetos">
+            <div class="card">
+                <h3>NeoAtendimento</h3>
+                <p>Um sistema completo de atendimento ao cliente, espcificamento clientes com defficiencia visual e auditiva.</p>
+                <button class="btn-projeto">Ver Detalhes</button>
+            </div>
+    </section>
+
+    <section id="contato" class="container">
+        <h2>Entre em Contato</h2>
+        <form id="form-contato">
+            <input type="text" id="nome" placeholder="Seu Nome" required>
+            <input type="email" id="email" placeholder="Seu E-mail" required>
+            <textarea id="mensagem" placeholder="Sua Mensagem" rows="5" required></textarea>
+            <button type="submit">Enviar Mensagem</button>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
